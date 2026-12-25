@@ -1,6 +1,6 @@
 # YC Application Form - Field Selector Map
 
-Verified against Summer 2026 form. Use these selectors directly - no discovery needed.
+Text field names on the main form confirmed 2026-12-25. Conditional fields, Yes/No toggles, batch preference, the category dropdown and the founder profile page were last verified 2026-04-28. No `select` element showed on 2026-12-25, so check how Category is built before filling it. The form changes between batches, so check them with `scripts/dump-form-fields.js` before filling.
 
 ---
 
@@ -79,8 +79,8 @@ Click the `label[for='...']` selector. Labels trigger the hidden input.
 ### Batch preference
 | Option | Selector |
 |--------|----------|
-| Summer 2026 | `label[for='batchPreference-current']` |
-| A batch after Summer 2026 | `label[for='batchPreference-future']` |
+| Open batch | `label[for='batchPreference-current']` |
+| A later batch | `label[for='batchPreference-future']` |
 
 ---
 
@@ -89,10 +89,7 @@ Click the `label[for='...']` selector. Labels trigger the hidden input.
 The profile page uses a custom form with section navigation. Navigate via the "Edit profile" link on the main application Founders section.
 
 ### Verifying current state
-Run `browser_evaluate` with this to see all field names and values at once:
-```js
-() => [...document.querySelectorAll('textarea,input[type="text"],input:not([type])')].map(el => `${el.tagName.toLowerCase()}[name="${el.name}"] = "${el.value.substring(0,40)}"`).join('\n')
-```
+Run `../scripts/dump-form-fields.js` with `browser_evaluate`. It lists fields without reading what was typed into them. To check what you filled, take a screenshot.
 
 ---
 

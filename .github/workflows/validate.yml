@@ -5,6 +5,8 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  schedule:
+    - cron: '0 8 * * 1'
 
 jobs:
   validate:
@@ -52,6 +54,10 @@ jobs:
           python3 -m json.tool evals/evals.json > /dev/null
           echo "evals/evals.json: valid JSON"
 
+      - name: Versions, single-sourced batch facts, staleness
+        run: |
+          python3 scripts/check_facts.py ${{ github.event_name == 'schedule' && '--strict' || '' }}
+
       - name: YAML frontmatter present in all SKILL.md files
         run: |
           failed=0
@@ -65,7 +71,6 @@ jobs:
 
   eval-coverage:
     runs-on: ubuntu-latest
-    if: github.event_name == 'push'
     steps:
       - uses: actions/checkout@v4
 

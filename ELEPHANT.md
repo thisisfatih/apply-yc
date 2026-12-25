@@ -51,3 +51,5 @@
 2026-07-26 18:10 : refresh: RFS fully rotated (10->13 themes), shift to defense/hard-tech/physical-world; several authors not YC partners -- @fatih
 2026-07-26 18:10 : refresh: partner roster -- Caldwell/Seibel/Migicovsky/Hariharan off active list, Livingston now "Founder, Retired"; added Managing vs General Partner split -- @fatih
 2026-07-26 18:10 : chore: v1.0.0->1.0.1 (plugin.json+README+CHANGELOG) for this data refresh, no code change — @fatih
+2026-12-25 : v1.1.0 upgrade on feat/spring-2027-upgrade (uncommitted) -- batch names + deadlines live only in yc-context.md; scripts/check_facts.py guards it + version sync (4 files) — @fatih
+2026-12-25 : live form: 21 main-form text fields match field-map. Still 2026-04-28: toggles, conditional fields, category, founder profile. No coding-session upload seen — @fatih

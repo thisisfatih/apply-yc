@@ -1,16 +1,15 @@
 ---
 name: yc-application
-description: Help founders write, draft, critique, and improve their Y Combinator application. Trigger on: YC, Y Combinator, applying to YC, YC application questions (50-char pitch, founder video, wildcard hack, impressive thing), YC interview, batch deadlines, Paul Graham essay, Requests for Startups. Also trigger for pitch help matching YC framing (what do you make, what's new, competitors, revenue) even without YC named. Built on PG's essay, partner advice (Seibel, Tan, Caldwell, Livingston), real applications (Dropbox S07, Basedash S20), 2025-2026 YC priorities. Drafts actual answers, not advice.
-version: 0.2.0
+description: Help founders write, draft, critique, and improve their Y Combinator application. Trigger on YC, Y Combinator, applying to YC, YC application questions (50-char pitch, founder video, wildcard hack, impressive thing), YC interview, batch deadlines, Paul Graham essay, Requests for Startups. Also trigger for pitch help matching YC framing (what do you make, what's new, competitors, revenue) even without YC named. Built on PG's essay, partner advice (Seibel, Tan, Caldwell, Livingston), real applications (Dropbox S07, Basedash S20), current YC priorities. Drafts actual answers, not advice.
 ---
 
 # YC Application Skill
 
-This skill helps a founder go from "I'm thinking about YC" to a submitted application that maximizes their chances of getting an interview. It draws on Paul Graham's "How to Apply to Y Combinator," partner commentary from Michael Seibel / Garry Tan / Dalton Caldwell / Jessica Livingston, two real successful applications (Dropbox S07, Basedash S20), and current 2025-2026 YC priorities.
+This skill helps a founder go from "I'm thinking about YC" to a submitted application that maximizes their chances of getting an interview. It draws on Paul Graham's "How to Apply to Y Combinator," partner commentary from Michael Seibel / Garry Tan / Dalton Caldwell / Jessica Livingston, two real successful applications (Dropbox S07, Basedash S20), and current YC priorities.
 
 ## Why this skill exists
 
-YC gets ~30,000 applications per batch and accepts ~1.5-2%. Paul Graham's own claim: of groups good enough to interview, **more than half blow the application** by failing to communicate clearly. The application is mostly a clarity test, not an idea test. The founder who gets an interview is rarely the one with the best idea - it's the one whose idea, team, and traction are most legible in the few minutes a partner spends on the form.
+YC gets roughly 30,000 applications per batch and accepts about 1-2% (third-party estimates; YC publishes no rate). Paul Graham's own claim: of groups good enough to interview, **more than half blow the application** by failing to communicate clearly. The application is mostly a clarity test, not an idea test. The founder who gets an interview is rarely the one with the best idea - it's the one whose idea, team, and traction are most legible in the few minutes a partner spends on the form.
 
 This skill is built around that fact. The core failure modes Claude is preventing on the user's behalf:
 - Marketing-speak / buzzwords ("revolutionizing", "AI-powered platform", "transforming the way...")
@@ -31,23 +30,27 @@ The right next step depends on where the founder is. Identify which of these mat
 
 **3. Founder is stuck on one specific question.** → Jump to `references/application-questions.md`, find that question, draft 2-3 alternative versions for them to pick between. The "What is your company going to make?" and the 50-character pitch are the highest-stakes; spend the most care there.
 
-**4. Founder is preparing the founder video.** → Read `references/video-and-demo.md`. Different rules apply: 1 minute, unlisted YouTube, no script, all founders on camera, decent audio.
+**4. Founder is preparing the founder video.** → Read `references/video-and-demo.md`. Different rules apply: 1 minute, uploaded on the form, no script, all founders on camera, decent audio.
 
 **5. Founder got an interview.** → Read `references/interview-prep.md`. The interview is 10 minutes, 2-3 partners, they've read the application. The single best preparation is *not* mock interviews - it's making real progress between application and interview. Give them the question bank and the "don't rehearse" framing.
 
 **6. Founder is reapplying.** → First check FOUNDER_PROFILE for `reapply_change` and scenario type - if founder-profile has already run, all scenario analysis is there; do not re-ask those questions. If no FOUNDER_PROFILE exists, run founder-profile before drafting. Then read `references/reapplying.md` and use the rubric matching the scenario type (A/B/C/D/E). The "what changed since last time" question becomes critical and is a real opportunity, not a chore.
 
-**7. Founder wants strategic context - should they apply, what is YC looking for now, what's an RFS.** → Read `references/yc-context.md`. Covers current batch structure (Spring/Summer/Fall/Winter), the current cycle's deadline, the 2025-2026 AI-heavy priorities, deal terms ($500k = $125k for 7% + $375k uncapped MFN SAFE), acceptance dynamics, and the current Requests for Startups themes (RFS authorship rotates across partners and outside domain experts, not just Garry Tan). For founders asking specifically about how Garry thinks or what the current YC CEO is optimizing for, also read `references/garry-philosophy.md`.
+**7. Founder wants strategic context - should they apply, what is YC looking for now, what's an RFS.** → Read `references/yc-context.md`. Covers batch structure, the application calendar, YC's AI-heavy priorities, deal terms ($500k = $125k for 7% + $375k uncapped MFN SAFE), acceptance dynamics, and the current Requests for Startups themes (authorship rotates, and is not just Garry Tan). For founders asking specifically about how Garry thinks or what the current YC CEO is optimizing for, also read `references/garry-philosophy.md`.
 
-## Fall 2026 - current cycle and new-since-Summer-2026 questions to draft
+## Check the date first
 
-**Fall 2026 on-time deadline is July 27, 2026, 8pm PT** (decisions by Aug 28, 2026). If a founder mentions a deadline, check `references/yc-context.md` for the current one rather than assuming.
+Before drafting or giving any timing advice, read the "Current cycle" section of `references/yc-context.md` and compare it with today's date. Tell the founder the target batch and deadline in one line. If an existing draft or FOUNDER_PROFILE was written for an earlier batch, say so and re-check traction numbers, the reapply answer and batch preference before reusing it.
 
-Two questions were added to the Progress section starting Summer 2026 and are presumed still live for Fall 2026 (verify exact wording at the live form, which sits behind login):
+## AI tooling questions
 
-**Tech stack + AI tools:** "What tech stack are you using, or planning to use? Include AI models and AI coding tools you use." Draft this when completing the Progress section. Be specific: list the actual stack, and explicitly name any AI coding tools (Claude Code, Cursor, Copilot). YC added this question to surface AI-native builders. Founders who use these tools heavily should say so - it's a positive signal, not a red flag.
+Draft these with the Progress section (confirm wording on the live form, which sits behind login):
 
-**Coding agent session export (optional, experimental):** "Attach a coding agent session you're particularly proud of." This is optional but high-upside. Help the founder identify a good session to export: something showing complex problem-solving, not a trivial task. In Claude Code: `/export` generates a transcript. Recommend they pick a session where the AI collaboration produced something non-obvious - architecture decisions, hard debugging, a clever solution. Frame it as: "Most founders won't submit one. A strong session is a free differentiator."
+**Tech stack + AI tools:** "What tech stack are you using, or planning to use? Include AI models and AI coding tools you use." Be specific: list the actual stack, and name the AI coding tools (Claude Code, Cursor, Copilot).
+
+**Coding agent session export (optional; no upload field showed on the form on 2026-12-25, so confirm it is there first):** "Attach a coding agent session you're particularly proud of." Help the founder pick a session showing complex problem-solving, such as architecture decisions or hard debugging. In Claude Code, `/export` generates a transcript. Before upload, have the founder check it for secrets, customer data and anything under NDA.
+
+**Paxel builder report (optional):** opt-in. Point the founder to paxel.ycombinator.com and let them decide.
 
 ## Core principles to apply across every answer
 
@@ -120,6 +123,6 @@ When critiquing:
 - `references/video-and-demo.md` - founder video guidelines and demo expectations
 - `references/interview-prep.md` - interview format, common questions, what to do and not do
 - `references/reapplying.md` - strategy for the "what changed" question and how to handle a previous rejection
-- `references/yc-context.md` - current batch structure, deal terms, RFS themes, who the partners are, and strategic context for 2025-2026
+- `references/yc-context.md` - current batch structure, deal terms, RFS themes, who the partners are, and strategic context
 - `references/successful-applications.md` - full text of Dropbox S07 and Basedash S20 applications with annotations on what works and why
 - `references/garry-philosophy.md` - Garry Tan's operating principles (Boil the Ocean, Jevons Paradox, ephemeralization, builder voice) applied to YC application coaching. Source: garryslist.org + garrytan/gstack.

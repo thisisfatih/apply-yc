@@ -7,13 +7,15 @@ Every URL/source pulled from during build. Use to verify claim, refresh stale da
 | URL | Used for |
 |-----|----------|
 | https://www.ycombinator.com/howtoapply | Paul Graham's "How to Apply" essay. Heavy quotation in `application-questions.md` and `successful-applications.md`. |
-| https://www.ycombinator.com/apply | Current batch deadline. Fetched July 26, 2026. Fall 2026 on-time deadline = July 27, 2026 8pm PT; decisions by Aug 28, 2026. Re-fetch quarterly. |
+| https://www.ycombinator.com/apply | Open batch and deadline. Fetched 2026-12-25: Spring 2027, February 22, 2027 8pm PT, decisions by March 12. Third-party sites showed February 15; the official page wins. |
 | https://www.ycombinator.com/apply/dropbox | Dropbox S07 full application. Quoted in `successful-applications.md` and `application-questions.md`. |
-| https://www.ycombinator.com/interviews | YC Interview Guide. Source for `interview-prep.md`. |
-| https://www.ycombinator.com/faq | Acceptance rate, deal terms, batch logistics. Source for `yc-context.md`. |
-| https://www.ycombinator.com/rfs | Requests for Startups (Fall 2026 list, fetched July 26 2026 - fully rotated from Spring 2026). Stale every batch. |
-| https://www.ycombinator.com/video | Founder video guidelines. Source for `video-and-demo.md`. |
-| https://www.ycombinator.com/people | Partner roster. Fetched July 26 2026. Source for `yc-context.md` partner list. Confirmed departed/no-longer-listed since last refresh: Dalton Caldwell, Michael Seibel, Eric Migicovsky, Anu Hariharan (Jessica Livingston now shown as "Founder, Retired"). Re-fetch quarterly - this rotates. |
+| https://www.ycombinator.com/interviews | YC Interview Guide, source for `interview-prep.md`. Not re-verified 2026-12-25 (page returned only its title). |
+| https://www.ycombinator.com/faq | Reapplying, solo founders, revenue mix, Paxel report. Publishes no acceptance rate. Fetched 2026-12-25. |
+| https://www.ycombinator.com/rfs | Requests for Startups. Fetched 2026-12-25; latest list was Winter 2027. |
+| https://www.ycombinator.com/video | Video rules (length, founders only, no script). Fetched 2026-12-25; does not say how to submit. |
+| https://www.ycombinator.com/people | Partner roster, fetched 2026-12-25 (16 General Partners). |
+| https://www.ycombinator.com/deal | Investment terms. Fetched 2026-12-25. |
+| https://www.ycombinator.com/blog/2027-app-and-demoday-dates | 2027 application calendar (posted 2026-12-08). |
 
 ## Garry Tan's operating philosophy (primary source)
 
@@ -50,7 +52,6 @@ Every URL/source pulled from during build. Use to verify claim, refresh stale da
 | capwave.ai/blog/blog-how-to-apply-to-y-combinator | 2026 deadline confirmation, current question list cross-check. |
 | joinleland.com/library/a/yc-application | Application section structure. |
 | pitchgrade.com/blog/y-combinator-application-guide | Common rejection patterns. |
-| flowjam.com/blog/yc-application-tips-2025 | Reapply rate (~30% of S24 applied before). |
 | linkedin.com/pulse/y-combinator-application-breakdown-andguide-nick-raushenbush | Question-by-question rubric guidance. |
 | razorpay.com/blog/writing-an-outstanding-y-combinator-application | "Do I understand it / like it / back it" framing. |
 | inkle.ai/blog/how-to-get-into-y-combinator | Founder-market-fit framing. |
@@ -62,38 +63,24 @@ Every URL/source pulled from during build. Use to verify claim, refresh stale da
 
 | Claim in skill | Source |
 |----------------|--------|
-| "30,000 applications per batch" | Capwave 2026 guide, Pitchgrade |
-| "1.5-2% acceptance rate" | Multiple, converged figure |
-| "Winter 2024: 260 from 27,000 (0.96%)" | growthlist.co |
+| ~30,000 applications per batch, 1-2% accepted | Third-party estimate (Capwave, Pitchgrade). YC publishes no rate |
 | "70+ AI companies in Spring 2025" | growthlist.co, CNBC |
-| "$500k = $125k for 7% + $375k uncapped MFN SAFE" | Multiple, ycombinator.com/faq |
+| $500k = $125k for 7% + $375k uncapped MFN SAFE | ycombinator.com/deal |
+| About half of a batch applied more than once; ~40% "just an idea"; 7% over $50k monthly revenue | ycombinator.com/faq |
 | "10-20% weekly growth" | Garry Tan via mixergy |
-| "~30% of S24 reapplied" | Flowjam |
 | "25-40% interview-to-offer rate" | Capwave |
 
 ## what to refresh
 
-**Quarterly (per batch):**
-- Application deadline in `yc-context.md`
-- RFS list in `yc-context.md`
-- Verify application form questions match `application-questions.md`
+**Every batch:** `yc-context.md` only (open batch, calendar, RFS, `last-verified`). Then check the live form with `skills/form-fill/scripts/dump-form-fields.js`.
 
-**Annually:**
-- Deal terms in `yc-context.md`
-- Partner roster
-- Acceptance rate stats
-- Batch size
+**Annually:** deal terms, partner roster, third-party acceptance estimates, the dated 2025-2026 commentary.
 
-**On major change:**
-- PG essay if rewritten (unlikely - stable since ~2018)
-- 4-batch structure if changed
-- Big partner reshuffle
+**On major change:** PG essay rewrite, batch structure change.
 
 ## what NOT trust forever
 
-- Fall 2026 RFS specifics - will stale again next batch (Winter 2026/27)
-- Specific deadline dates - stale every batch (Fall 2026: July 27, 2026 8pm PT - gone the moment Winter 2026 opens)
-- Partner roster - rotates faster than expected; verified July 2026 that 4 names present at the last refresh (Caldwell, Seibel, Migicovsky, Hariharan) are no longer listed
-- "Current as of 2025-2026" framing - re-date annually
-- Acceptance rate - drift over time
-- Garry Tan's specific quotes - fresh as of late 2025, stale by 2027
+- RFS list, deadlines, partner roster: all rotate.
+- Third-party volume and acceptance figures.
+- Garry Tan quotes: from late 2025 and early 2026.
+- Form selectors: main-form text fields confirmed 2026-12-25; toggles, conditional fields and founder profile 2026-04-28.

@@ -1,6 +1,6 @@
 # apply-yc
 
-<img src="https://img.shields.io/badge/version-1.0.1-green"> <img src="https://img.shields.io/badge/license-MIT-green"> <img src="https://img.shields.io/badge/platform-Claude%20Code-blue">
+<img src="https://img.shields.io/badge/version-1.1.0-green"> <img src="https://img.shields.io/badge/license-MIT-green"> <img src="https://img.shields.io/badge/platform-Claude%20Code-blue">
 
 Claude Code plugin for writing YC applications that get interviews.
 
@@ -25,7 +25,7 @@ Three skills. Run in order.
 
 Fires first. Understand the founder before touching the form.
 
-- **Reapply check** — Applied before? What batch, what feedback, what changed? 30% of accepted founders applied before. This context changes everything.
+- **Reapply check** — Applied before? What batch, what feedback, what changed? About half of a typical batch applied more than once. This context changes everything.
 - **Deep discovery** — Founder background, hard achievements, company, traction, why now. Probes until specific. No adjectives, only facts.
 - **Angle analysis** — Surfaces your 3 strongest cards for a YC partner. Flags instant-reject risks (no technical founder, no product, no traction, "no competitors") before any drafting happens.
 
@@ -89,7 +89,7 @@ If you don't want Playwright, the first two skills work standalone. Run `founder
 
 ## Maintenance
 
-**Every batch (4x/year):** refresh `yc-context.md` — deadlines, RFS list, deal terms. A scheduled agent does this automatically and opens a PR if anything changed.
+**Every batch (4x/year):** refresh `yc-context.md` (open batch, calendar, RFS list, deal terms) and its `last-verified` date. It is the only file with batch names and deadlines. A weekly CI run fails once the open deadline passes or the facts are over 100 days old. GitHub pauses scheduled runs after 60 days without repo activity, so check the Actions tab each batch. Run `python3 scripts/check_facts.py --strict` locally.
 
 **Every year:** re-verify deal terms, partner roster, acceptance rate stats.
 
@@ -110,15 +110,20 @@ skills/
       reapplying.md             "what changed" strategy + implicit signal detection
       successful-applications.md Dropbox S07 + Basedash S20 annotated
       video-and-demo.md         founder video guidelines
-      yc-context.md             batch structure, deal terms, RFS, partners
+      yc-context.md             calendar (single source), deal terms, RFS, partners
+      garry-philosophy.md       Garry Tan principles applied to applications
   founder-profile/
     SKILL.md                    discovery + angle analysis
   onboarding/
     SKILL.md                    entry point — routes to the right skill
   form-fill/
     SKILL.md                    Playwright form filler
+    references/field-map.md     form selectors
+    scripts/dump-form-fields.js re-check selectors (reads no values)
+scripts/
+  check_facts.py                version sync + stale-fact check
 evals/
-  evals.json                    5 test cases
+  evals.json                    11 test cases
   inputs/                       3 real accepted applications (Flex S16, OpenPhone S18, Muse W12)
 docs/
   sources.md                    all citation URLs + refresh schedule

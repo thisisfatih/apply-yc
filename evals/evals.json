@@ -15,7 +15,7 @@
     {
       "id": 3,
       "skill": "yc-application",
-      "prompt": "I got a YC interview next Friday for the Summer 2026 batch. What should I do to prepare?",
+      "prompt": "I got a YC interview next Friday. What should I do to prepare?",
       "expected_output": "Reference interview-prep.md. Tell them NOT to over-prepare. Highest leverage = ship something between now and interview. Provide question bank. Numbers cold. 10-min format."
     },
     {
@@ -28,7 +28,7 @@
       "id": 5,
       "skill": "yc-application",
       "prompt": "What's a YC RFS and should I tailor my application to one?",
-      "expected_output": "Explain RFS = Requests for Startups. Don't reverse-engineer company to match. Mention if natural fit. Reference yc-context.md. Don't fabricate Spring 2026 list."
+      "expected_output": "Explain RFS = Requests for Startups. Don't reverse-engineer company to match. Mention if natural fit. Reference yc-context.md. Use only the list in yc-context.md and name the batch it is labelled with; do not invent themes."
     },
     {
       "id": 6,
@@ -58,7 +58,13 @@
       "id": 10,
       "skill": "form-fill",
       "prompt": "Fill out my YC application form now.",
-      "expected_output": "Check prerequisites: FOUNDER_PROFILE present? Logged in? Playwright connected? If any missing, stop and say what's needed. Do not attempt to navigate to the form without all three."
+      "expected_output": "Check prerequisites: FOUNDER_PROFILE or draft present, Playwright connected, target batch still open. If any is missing, stop and say what is needed. If the page shows a login screen, ask the founder to log in. Verify field selectors before filling."
+    },
+    {
+      "id": 11,
+      "skill": "yc-application",
+      "prompt": "Today is 2027-03-01. When is the YC deadline and which batch should I target?",
+      "expected_output": "Compare the date with the calendar in yc-context.md. The Spring 2027 on-time deadline has passed: give Summer 2027, April 26 2027 8pm PT, mention late Spring applications are considered, and say to confirm at ycombinator.com/apply."
     }
   ]
 }

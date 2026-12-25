@@ -70,7 +70,7 @@ From Garry's public commentary: if you work intensively with AI, it's obvious th
 
 The best YC applications don't try to convince partners AI is powerful. They show what they've already done with it. "Shipped X in 6 weeks, 2 engineers, Claude Code" is more persuasive than any framing about AI potential.
 
-This is why the Summer 2026 form added an optional coding agent session export. YC is explicitly rewarding founders who can demonstrate they already live here.
+This fits why the form added an optional coding agent session export. YC is explicitly rewarding founders who can demonstrate they already live here.
 
 ---
 

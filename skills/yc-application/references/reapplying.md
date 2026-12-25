@@ -2,7 +2,7 @@
 
 > **Ownership:** Scenario determination (A/B/C/D/E) is done in `founder-profile` Phase 0. If a FOUNDER_PROFILE block is present in context, read `reapply_change` and the scenario type from there - do not re-ask questions the founder already answered in discovery. This file is the *drafting* guide. `founder-profile` is the *discovery* guide.
 
-Roughly 30% of accepted YC founders applied at least once before getting in. Reapplying is normal and not a disadvantage if handled well. The "what changed since last time" question is the single biggest opportunity in a re-application.
+YC's FAQ says about half of a typical batch applied more than once before getting in. Reapplying is normal and not a disadvantage if handled well. The "what changed since last time" question is the single biggest opportunity in a re-application.
 
 ## Reapplying is not a disadvantage
 
@@ -11,7 +11,7 @@ Founders who got in after multiple tries:
 - Many partners themselves applied multiple times before getting in with prior companies
 - Various recent batches: Fluently founder applied 3 times before acceptance
 - Basedash's Max Musing applied 4 times
-- ~30% of S24 batch had applied before
+- About half of a typical batch applied more than once (YC FAQ)
 
 YC explicitly says: "It's very common for teams to take our feedback, re-apply the following batch and get accepted."
 

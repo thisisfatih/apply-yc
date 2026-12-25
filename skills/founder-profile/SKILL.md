@@ -11,6 +11,12 @@ Three phases - all must complete before anything gets drafted or filled.
 
 ---
 
+## Target batch
+
+Read the "Current cycle" section of `../yc-application/references/yc-context.md`, compare it with today's date, and tell the founder which batch they are applying to and when it closes. Record it as `target_batch`.
+
+---
+
 ## Phase 0: Reapply check
 
 YC tracks founders, not companies. A partner sees your full application history regardless of whether the current idea or team is different. Ask about every person on the founding team.
@@ -122,13 +128,13 @@ Conversational. Not form-shaped. Ask one thread at a time, follow the interestin
 
 **Push until you have numbers.** If revenue is 0, that's the answer - not a description.
 
-### Tech stack + AI tooling (Summer 2026 - new question on form)
+### Tech stack + AI tooling
 
 - What's your stack? (languages, frameworks, infra, AI APIs)
 - Do you use AI coding tools? Which ones - Claude Code, Cursor, Copilot, other?
 - How central is AI tooling to how you actually build?
 
-Summer 2026 has an explicit form question asking for tech stack including AI models and AI coding tools. Also an optional upload of a coding agent session export (Claude Code `/export`, Cursor transcript). If the founder uses these tools seriously, flag it as a differentiator to highlight - YC added this question specifically to find AI-native builders.
+The form has an explicit question asking for tech stack including AI models and AI coding tools. Also an optional upload of a coding agent session export (Claude Code `/export`, Cursor transcript). If the founder uses these tools seriously, flag it as a differentiator to highlight - YC added this question specifically to find AI-native builders.
 
 ---
 
@@ -136,7 +142,7 @@ Summer 2026 has an explicit form question asking for tech stack including AI mod
 
 After discovery, before any drafting, output this block and ask the founder to confirm or correct it.
 
-Check `references/yc-context.md` for the current RFS list before filling in "RFS alignment" below. Rule: if the company *naturally* fits a theme, name it and flag it as a positive signal to surface in the application. If it only fits with a stretch, mark it forced-fit and don't use it.
+Check `../yc-application/references/yc-context.md` for the current RFS list before filling in "RFS alignment" below. Rule: if the company *naturally* fits a theme, name it and flag it as a positive signal to surface in the application. If it only fits with a stretch, mark it forced-fit and don't use it.
 
 ```
 ## YC Angle Analysis
@@ -272,6 +278,7 @@ FOUNDER_PROFILE
 
 ## Application Context
 
+- target_batch: [batch name and deadline]
 - why_yc: [what convinced them to apply, referral, events attended]
 - how_heard: [e.g. "Twitter / friend referral / YC blog"]
 

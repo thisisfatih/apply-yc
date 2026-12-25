@@ -1,63 +1,77 @@
-# YC Context (2026)
+# YC Context
 
 Strategic context for founders deciding whether to apply, what YC is currently looking for, and the deal terms.
 
-## Current cycle: Fall 2026 - deadline is imminent
+**This file is the only place batch names and deadlines are written.** Every other skill file points here. `scripts/check_facts.py` enforces that.
 
-**Fall 2026 on-time deadline: July 27, 2026, 8pm PT.** Decisions for on-time applicants land by August 28, 2026. Batch runs October-December 2026 in San Francisco. Late applications are still reviewed but with no timing guarantee. If a founder is reading this close to the deadline, that's the single most important fact - lead with it.
+## Current cycle
 
-## Batch structure (current)
+<!-- last-verified: 2026-12-25 -->
 
-YC moved from 2 batches per year to **4 batches per year** in 2024:
-- **Spring** (deadline ~February, batch ~April-June)
-- **Summer** (deadline ~May, batch ~July-September)
-- **Fall** (deadline ~late July, batch ~October-December)
-- **Winter** (deadline ~November, batch ~January-March)
+**Open batch: Spring 2027.** Runs March to June 2027 in San Francisco. On-time applicants get a decision by March 12, 2027. Interviews are mostly by video in February and March, and the decision usually arrives by email within 24 hours of the interview. Late applications are considered, with no promised reply date. YC reviews on a rolling basis and often interviews early, so earlier is better.
 
-Each batch is ~250-300 companies. The on-time deadline matters: applications submitted before it get a guaranteed decision date.
+### Application calendar
 
-**Specific upcoming deadlines** can shift; the founder should check ycombinator.com/apply for the current cycle rather than trust a hardcoded date past this batch.
+| Batch | On-time deadline (8pm PT) |
+|---|---|
+| Spring 2027 | 2027-02-22 |
+| Summer 2027 | 2027-04-26 |
+| Fall 2027 | 2027-07-26 |
+| Winter 2028 | 2027-11-08 |
+
+**How to use the calendar:** compare today's date with the table. The target batch is the first row whose deadline has not passed. If that is not the open batch named above, the rest of this section is out of date: confirm at ycombinator.com/apply. If every row has passed, do not guess a date. Fetch ycombinator.com/apply or ask the founder to check it.
+
+## Batch structure
+
+Four batches a year: Winter (January to March), Spring (March to June), Summer (July to September), Fall (October to December). Accepted companies are invested in as soon as they are accepted, not at batch start.
 
 **Early Decision** lets you apply now for a future batch (e.g. apply in July for the Winter batch). Useful if you're a current student graduating later, or you want to get on YC's radar without committing to drop everything next month.
 
-**Batch structure detail (new framing, Fall 2026):** YC now describes the batch as a "house model" - several small, autonomous groups of companies. Founders meet weekly with a dedicated YC General Partner, plus weekly dinners within their company group. The batch opens with a 3-day in-person kickoff. Program time commitment is billed as "a few hours a week if you do everything recommended" - all components optional beyond the core structure.
+**Inside the batch:** YC has described small groups of companies that meet weekly with a dedicated General Partner, plus group dinners and an in-person kickoff (noted July 2026). The FAQ puts the program's time commitment at a few hours per week. Founders are expected to work on the company full time.
 
 ## Deal terms (current standard)
 
-YC invests **$500,000 total** in two parts:
-- **$125k for 7% equity** - post-money SAFE
-- **$375k uncapped MFN SAFE** - Most Favored Nation provision (you give YC the same terms as your best future investor, capped at this amount)
+YC invests **$500,000** in two SAFEs (source: ycombinator.com/deal):
+- **$125k post-money SAFE for a fixed 7%** of the company, including any existing option pool
+- **$375k uncapped MFN SAFE.** It converts on the best terms later SAFE investors get (Most Favored Nation). YC's example: at a $15M post-money cap it becomes 2.5%
 
-The deal is non-negotiable. Every accepted company gets the same terms. You don't pitch on valuation; YC's terms are fixed.
+YC also gets pro rata and participation rights in later rounds. No program fees. The terms are the same for every company. YC invests in US, Canada, Cayman and Singapore corporations.
 
 ## Acceptance dynamics
 
-- ~30,000 applications per batch in 2025-2026
-- ~250-300 accepted per batch → **~1-2% acceptance rate**
-- ~3-5% of applicants get an interview
-- Of interviewees, ~25-40% get offers
-- Winter 2024 specifically: 260 from 27,000 = 0.96% acceptance
+YC publishes no acceptance rate. The volume and rate figures below are third-party estimates; say so if you quote them.
+
+- Roughly 30,000 applications per batch, ~250-300 accepted → **~1-2%**
+- ~3-5% of applicants get an interview; of those, ~25-40% get offers
+
+From YC's FAQ:
+- About 40% of each batch is "just an idea" at acceptance
+- 7% of recent batches had over $50k monthly revenue
+- About half of a typical batch applied more than once before getting in
+- Solo founders are regularly accepted
 
 **What this means strategically:**
-- The application is a clarity test more than an idea test (because too many strong ideas are rejected for being communicated badly)
-- Getting to an interview is the hard part; converting an interview is much higher base rate
-- Solo founders are accepted at a lower rate - but they're accepted
+- The application is a clarity test more than an idea test
+- Getting to an interview is the hard part
+- A rejection is not final; progress between applications is what counts
 
-## What YC is currently looking for (2025-2026)
+## What YC is looking for
 
-Garry Tan (current CEO) and the partners have been explicit about current priorities:
+The five points below are commentary from 2025 and early 2026. Treat them as background, not current policy. The RFS list further down is the fresher signal.
+
+Garry Tan (CEO) and the partners have described these priorities:
 
 **1. AI-native companies, not AI-bolted-on.** Spring 2025 batch was 70+ AI companies in 18 categories. Garry: "YC wants founders who treat AI agents not as features but as the core operating system of brand-new companies and industries." Companies are growing 10-20% per week (vs. the historical 2-4%) because AI has shifted software from "nice to have" to "I need it now."
 
-**2. Vertical AI agents, and now a widening physical-world lens.** The vertical-agent thesis still holds - "AI-native hedge funds," "AI for government," "Cursor for product managers" were the framing a batch ago, each a *replacement* of a human workflow, not a tool layered on top. The Fall 2026 RFS list (see below) tilts noticeably toward hard-tech and physical-world plays - defense tech, offshore compute, robotics/human-hybrid workforces, physical-world data collection - alongside the software-agent asks. Don't assume "AI wrapper on SaaS" is still the median expectation; bring a real domain angle, software or physical.
+**2. Vertical AI agents, plus the physical world.** Agents that replace a human workflow, not tools layered on top. The current RFS list also leans toward robotics, space, data-center supply and government. Don't assume "AI wrapper on SaaS" is the median expectation; bring a real domain angle, software or physical.
 
 **3. Small teams reaching big revenue.** YC companies with 10-20 people reaching $10-20M ARR in 10-20 months. The current YC is comfortable funding companies that explicitly plan to stay lean.
 
 **4. Founders who shipped before they applied.** "About a quarter of the current YC batch is vibe coding their way to product market fit." The bar to ship has collapsed; the bar to demonstrate execution has risen.
 
-**5. AI coding tool fluency.** Summer 2026 introduced an explicit form question asking for your tech stack *including AI models and AI coding tools* (Claude Code, Cursor, Copilot, etc.), plus an optional upload of a coding agent session export. This skill assumes it carries into Fall 2026 since YC rarely removes a form question once added - but the live form sits behind a login this skill can't check directly, so confirm the exact wording at apply.ycombinator.com before finalizing an answer. YC added this to surface founders who treat AI tooling as core infrastructure, not an add-on. If you use Claude Code or Cursor heavily, this is a direct competitive advantage in the application itself.
+**5. AI coding tool fluency.** The application has asked for your tech stack *including AI models and AI coding tools*, and had an optional coding agent session upload (not seen on the form on 2026-12-25). Confirm the exact wording on the live form. The FAQ also lists an optional **Paxel builder report** (paxel.ycombinator.com), used only if the applicant opts in. This skill has not been able to read the Paxel page, so do not describe what it collects; send the founder there to read it before opting in.
 
-## YC's AI-native company doctrine (2025-2026)
+## YC's AI-native company doctrine
 
 YC has published specific doctrine on what "AI-native" means operationally. These concepts come up in interviews and are strong signals in applications. Founders building AI-native companies should be able to speak to these fluently.
 
@@ -82,31 +96,27 @@ YC has published specific doctrine on what "AI-native" means operationally. Thes
 
 **How to use this in the application:** These concepts belong in answers about *why you'll win* (D1, D3) and *how you operate* (B section, team, co-founder story). Don't name-drop "token-max" as a buzzword - demonstrate it with specifics: your team size, your API bill, what you've shipped without a full engineering team.
 
-## Fall 2026 Requests for Startups (from ycombinator.com/rfs)
+## Requests for Startups (from ycombinator.com/rfs)
 
-YC's RFS list signals what they actively want to see applications for. It fully rotates most batches - the Spring 2026 list (Cursor for PMs, AI-native hedge funds, stablecoin rails, etc.) is gone. The Fall 2026 themes:
+Latest published list as of 2026-12-25 is **Winter 2027**, even though the open batch is Spring 2027. Lists rotate almost completely each time, so re-check the page.
 
-- **The Primer** (Andrew Miklas) - adaptive AI tutoring for children: reading, writing, math at private-tutor quality, at scale
-- **The Future of American Defense** (Daniel P. Driscoll, US Secretary of the Army) - commercial tech for ground combat: low-cost interceptors, sensors, drones, resilient logistics
-- **A Cloud for Small Software** (Pete Koomen) - infra that simplifies deploying/sharing single-user or small-team bespoke tools
-- **Multiplayer AI** (Aaron Epstein) - collaborative agent systems where teams share and work in the same agent sessions
-- **Compute at Sea** (Francois Chaubard) - offshore, modular data centers to route around electricity/land constraints for AI compute
-- **AI-Powered Consumer Products for 1 Billion People** (Raphael Schaad) - mass-market consumer apps riding increasingly cheap, capable AI agents
-- **AI for the Aging Population** (Max Kolysh) - voice interfaces, monitoring, robotics, and coordination tools for the caregiving shortage
-- **New Operating Systems for the Physical World** (Charlie Warren) - software managing hybrid human-robot workforces in construction, maintenance, fleet ops
-- **The Best Time to Build in Crypto** (Nemil Dalal) - crypto-rail infra/apps for payments, capital raising, agent commerce
-- **Data for the Real World** (Austin Tindle and Diana Hu) - dense physical-world data collection to feed AI models for energy, agriculture, logistics
-- **Proving You're Human** (Max Kolysh) - trust infra verifying real humans in digital interactions against deepfakes/voice cloning
-- **AI-Native Compliance Infrastructure** (Daivik Goel) - automated regulatory monitoring/reporting to cut manual compliance overhead
-- **Self-Maintaining APIs** (Harsha Gaddipati) - agents that auto-update customer codebases when API providers ship breaking changes
+- **Startups in a World of Abundant Space Access** (Ankit Gupta) - businesses that assume launch costs fall 100x
+- **The $15-an-Hour Expert** (Brad Flora) - AI that lets ordinary workers do work where a credential is the bottleneck
+- **Robots Made in America** (Diana Hu) - US robot hardware and supply chains, including magnets and motors
+- **LLMs That Write Well** (Jared Friedman) - a model people like talking to
+- **Plaid for Government Benefits** (Gustaf Alströmer) - verified income, tax and residency data for benefit programs
+- **Wall Street for the Physical Buildout** (Brad Flora) - lending, leasing and hedging for robots and GPU capacity
+- **Vertical Foundation Models** (Diana Hu) - specialized models for manufacturing, energy and biology
+- **AI for City Hall** (Gustaf Alströmer) - permits, 311, public records, licensing, inspections
+- **Data Center Supply Chain** (Jared Friedman) - transformers, switchgear, cooling and more
+- **AI for the Air-Gapped Economy** (Brad Flora) - frontier AI on-prem for defense, banks, hospitals
+- **Own Your Intelligence** (Jon Xu) - companies owning and improving specialized models instead of renting
 
-Notable shift from Spring 2026: fewer purely-software-agent RFSs, more physical-world/hard-tech (defense, offshore compute, robotics, physical data collection) and trust/compliance infra. Several authors (Driscoll, Chaubard, Schaad, Kolysh, Warren, Dalal, Tindle, Goel, Gaddipati) are not on YC's own partner roster - RFS authorship is opened to founders and outside domain experts, not just partners.
-
-**How to use the RFS:** Don't reverse-engineer your company to match an RFS. But if your company *naturally* fits one, mention it. It's a positive signal that someone at YC has actively put weight behind that domain. Re-check ycombinator.com/rfs each batch - this list is one of the fastest-rotating things in this reference.
+**How to use the RFS:** Don't reverse-engineer your company to match an RFS. If your company *naturally* fits one, mention it. Most funded companies fit none.
 
 ## YC partners (you'll likely interview with one of these)
 
-Re-fetched from ycombinator.com/people, July 2026. This roster changes - don't treat names here as permanent.
+From ycombinator.com/people, 2026-12-25. This roster changes - don't treat names here as permanent.
 
 - **Garry Tan** - President & CEO. Co-founded Posterous (acquired by Twitter), Initialized Capital. Strong interest in AI, contrarian bets, San Francisco. Not listed among the interview-rotation Managing/General Partners below - his current role is company-wide leadership, not routine partner interviews.
 
@@ -121,6 +131,8 @@ Re-fetched from ycombinator.com/people, July 2026. This roster changes - don't t
 - **Grey Baker** - Co-founder of Pincites (S23) and Dependabot; early GoCardless (YC S11).
 - **Tom Blomfield** - Co-founder of Monzo and GoCardless (YC S11).
 - **Tyler Bosmeny** - Co-founder/CEO of Clever (S12).
+- **Raphael Schaad** - General Partner.
+- **Vivian Midha Shen** - General Partner.
 - **Nicolas Dessaigne** - Co-founder of Algolia (YC W14).
 - **Aaron Epstein** - Co-founder of Creative Market (YC W10, sold to Autodesk).
 - **Brad Flora** - Co-founder of Perfect Audience.
@@ -143,13 +155,13 @@ You don't pick which partner reviews you. All partners read all applications ind
 
 Some calibration questions a founder might ask:
 
-**"Am I too early?"** No. ~40% of YC-funded companies in each batch are pre-revenue, just an idea. If you have a co-founder team and an idea you're excited about, apply. Waiting for traction usually means waiting too long.
+**"Am I too early?"** No. About 40% of each batch is "just an idea" (YC FAQ). If you have a co-founder team and an idea you're excited about, apply. Waiting for traction usually means waiting too long.
 
-**"Am I too late / too far along?"** Probably not. ~7% of recent batches had >$50k MRR at acceptance. Companies like Rappi and MessageBird joined YC at $1M+ ARR. Stage isn't disqualifying.
+**"Am I too late / too far along?"** Probably not. 7% of recent batches had over $50k monthly revenue at acceptance. Companies like Rappi and MessageBird joined YC at $1M+ ARR. Stage isn't disqualifying.
 
-**"I'm a solo founder. Should I apply?"** Yes, with eyes open. Acceptance rate is lower for solos but they do get in (Basedash's Max Musing got in solo). Address it directly in the application - explain why solo and what your hiring/co-founder plan is.
+**"I'm a solo founder. Should I apply?"** Yes, with eyes open. YC regularly accepts them, though going alone is harder (Basedash's Max Musing got in solo). Address it directly in the application - explain why solo and what your hiring/co-founder plan is.
 
-**"I'm not in the US. Should I apply?"** Yes. YC funds globally. ~10-15% of recent batches are non-US. The constraint is being physically in San Francisco for the 3-month batch itself.
+**"I'm not in the US. Should I apply?"** Yes. YC funds globally, and you do not need a US company or visa before applying. The constraint is being in San Francisco for the batch.
 
 **"I don't have a technical co-founder. Should I apply?"** With caution. Michael Seibel: "The founding team can't build an MVP and relies on external contractors" is one of YC's top three turn-offs. If you're a non-technical founder, either find a technical co-founder before applying, or address the gap directly with strong evidence you can ship without one.
 
@@ -158,7 +170,7 @@ Some calibration questions a founder might ask:
 ## What YC will not do
 
 - Pay attention to credentials in lieu of progress. Stanford and MIT founders get rejected all the time. Self-taught founders from outside the US get accepted.
-- Negotiate the deal. $500k for 7% + uncapped SAFE. Always.
+- Negotiate the deal. Same two SAFEs for everyone.
 - Run the program remotely. They tried during Covid and explicitly went back to in-person in 2022. You will move to SF for 3 months.
 - Sign NDAs to read your application. Don't ask.
 
