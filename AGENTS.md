@@ -1,6 +1,8 @@
 # apply-yc
 
 > Works natively in **Claude Code**, **Cursor**, **OpenAI Codex CLI**, **Google Antigravity (`agy`)**, and **GitHub Copilot**.
+>
+> **Disclaimer:** Independent open-source project - not affiliated with or endorsed by Y Combinator. Just a founder trying to help other founders.
 
 Zero-load Y Combinator application toolkit. Paste a repo + website (plus optional Stripe/bank CSV, LinkedIn PDF, or prior YC app) to pre-fill ~75% of your application from verified facts, draft partner-grade answers in your own voice, audit your 60s founder video, auto-record a Playwright product demo, and optionally auto-fill `apply.ycombinator.com`.
 
