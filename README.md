@@ -4,6 +4,8 @@
 
 Zero-load Y Combinator application toolkit for **Claude Code**, **Cursor**, **OpenAI Codex CLI**, **Google Antigravity (`agy`)**, and **GitHub Copilot**.
 
+> **Disclaimer:** Independent open-source project - not affiliated with, endorsed by, or sponsored by Y Combinator. Just a founder trying to help other founders.
+
 Paste your **repo + website** (plus optional Stripe/bank CSV, LinkedIn PDF, or prior YC app). `apply-yc` pre-fills ~75% of your profile from verified facts, asks only 5-8 human questions, drafts partner-reviewed answers in your real voice, audits your 1-minute founder video, auto-records a working Playwright product demo, and optionally auto-fills `apply.ycombinator.com`.
 
 Built on Paul Graham's "How to Apply" essay, partner advice (Tan, Friedman, Taggar, Hu, Flora, Alstromer, Blomfield, Koomen, Epstein, Seibel, Caldwell, Livingston), 8+ real accepted applications (Dropbox S07, DoorDash S13, GitLab W15, Razorpay W15, Flex S16, OpenPhone S18, Basedash S20, PostHog/Supabase W20), and real rejection postmortems.
