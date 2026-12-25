@@ -1,6 +1,6 @@
 ---
 name: apply-yc-onboarding
-description: Welcome and orient a founder when they first install or open the apply-yc plugin. Trigger on: "how does this work", "what can you do", "help me get started", "I just installed this", or when a founder opens Claude Code and the apply-yc plugin is active but no other skill has been triggered yet. Runs once to orient the founder, then hands off to the right skill.
+description: Welcome and orient a founder when they first install or open the apply-yc plugin. Trigger on "how does this work", "what can you do", "help me get started", "I just installed this", or when a founder opens Claude Code and the apply-yc plugin is active but no other skill has been triggered yet. Runs once to orient the founder, then hands off to the right skill.
 ---
 
 # apply-yc Onboarding
@@ -45,7 +45,7 @@ Invoke `founder-profile` skill.
 ### "Yes, applied before" (any prior batch)
 
 Say:
-> That context matters a lot - about 30% of accepted founders applied before. I'll want to know what batch, whether you got an interview, what feedback you received, and what's materially changed since then. That shapes the whole application.
+> That context matters a lot - YC says about half of a typical batch applied more than once. I'll want to know what batch, whether you got an interview, what feedback you received, and what's materially changed since then. That shapes the whole application.
 
 Invoke `founder-profile` skill. (It starts with the reapply check.)
 

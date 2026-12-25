@@ -1,6 +1,6 @@
 # YC Application Questions - Full Reference
 
-Current as of Fall 2026 (on-time deadline: July 27, 2026, 8pm PT). The form is a single-page application at `apply.ycombinator.com`. Founder profile details (accomplishments, background) are filled on per-founder sub-pages, then the main form is completed.
+For the open batch and deadline, see `yc-context.md`. Question wording was last checked against the live form on 2026-04-28; confirm it on the form before finalizing. The form is a single-page application at `apply.ycombinator.com`. Founder profile details (accomplishments, background) are filled on per-founder sub-pages, then the main form is completed.
 
 ---
 
@@ -179,13 +179,16 @@ Current stage: idea, prototype, live product, revenue, profitable? State what ex
 ### "How long have each of you been working on this? How much of that has been full-time?"
 Per-founder, specific. "3 months part time. About ~5KLOC client and ~2KLOC server" (Dropbox). Quantify "part-time" - hours/week, or project output.
 
-### "What tech stack are you using, or planning to use? Include AI models and AI coding tools you use." ⭐ Added Summer 2026, presumed still live for Fall 2026
-YC explicitly wants to know about AI tooling. List the stack: languages, frameworks, infrastructure, AI APIs/models, AI coding tools (Claude Code, Cursor, Copilot). Don't sanitize this - if AI is central to how you build, say so. YC considers AI-native development a positive signal for Summer 2026.
+### "What tech stack are you using, or planning to use? Include AI models and AI coding tools you use." ⭐ confirm wording on the live form
+YC explicitly wants to know about AI tooling. List the stack: languages, frameworks, infrastructure, AI APIs/models, AI coding tools (Claude Code, Cursor, Copilot). Don't sanitize this - if AI is central to how you build, say so. YC treats AI-native development as a positive signal.
 
-### "Optional: attach a coding agent session you're particularly proud of." ⭐ Experimental, added Summer 2026
-YC accepts .md or .txt exports from coding agents (Claude Code, Cursor, etc.). Use `/export` in Claude Code or equivalent in Cursor. Submit a session showing non-trivial AI-assisted engineering - problem diagnosis, architecture decisions, complex debugging. Max 25MB.
+### "Optional: attach a coding agent session you're particularly proud of." ⭐ Experimental
+No upload field for this showed on the main form on 2026-12-25; check the live form before preparing one. When present, YC accepted .md or .txt exports from coding agents (Claude Code, Cursor, etc.). Use `/export` in Claude Code or equivalent in Cursor. Submit a session showing non-trivial AI-assisted engineering - problem diagnosis, architecture decisions, complex debugging. Max 25MB.
 
 This is optional but a real differentiator. Most founders won't submit one. A strong session export shows how you think and how you work.
+
+### Optional: Paxel builder report (placement on the form unverified)
+YC's FAQ lists it as optional and used only if you opt in (paxel.ycombinator.com). The founder reads that page and decides; do not opt in for them.
 
 ### "Are people using your product?" Yes/No
 
@@ -296,9 +299,9 @@ Honest. One or two sentences.
 
 ## Batch Preference
 
-Select: Fall 2026 (October-December, San Francisco) OR a batch after Fall 2026.
+Choose the open batch or a later one (Early Decision). Batch names and dates are in `yc-context.md`.
 
-If choosing a future batch, explain briefly why in the application - e.g. you'll be done with school or closing a major deal.
+If choosing a later batch, explain briefly why - e.g. you'll be done with school or closing a major deal.
 
 ---
 

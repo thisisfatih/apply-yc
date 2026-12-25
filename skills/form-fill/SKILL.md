@@ -31,7 +31,14 @@ Before starting:
 
 ---
 
-## Form structure (Summer 2026)
+## Before filling
+
+1. Check `target_batch` in the FOUNDER_PROFILE (or the draft) against the "Current cycle" section of `../yc-application/references/yc-context.md`. If it is missing or its deadline has passed, stop and ask the founder which batch they are applying to.
+2. Run `scripts/dump-form-fields.js` with `browser_evaluate` on each form page and compare the result with `references/field-map.md`. Use a mapped selector only if it is still there, and confirm with `browser_snapshot` that it sits under the expected question (the script leaves the label blank when a field has none). For anything changed or new, read the page with `browser_snapshot`, tell the founder, and update the map.
+
+---
+
+## Form structure
 
 The YC application has two layers:
 1. **Main application** at `apply.ycombinator.com/apps/[id]/edit` - contains Founders, Founder Video, Company, Progress, Idea, Equity, Curious, Batch Preference
@@ -151,7 +158,7 @@ Fill in order:
 1. "How far along are you?" - current stage, what's shipped, user/revenue state
 2. "How long have each of you been working on this? How much of that has been full-time? Please explain."
 3. **"What tech stack are you using, or planning to use, to build this product? Include AI models and AI coding tools you use."** - list specific stack; explicitly mention Claude Code, Cursor, or other AI coding tools if used
-4. **"Optional: attach a coding agent session you're particularly proud of."** - .md or .txt file, 25MB max. Flag: "YC is asking for a Claude Code or Cursor session export. If you have a session transcript showing good AI-assisted work, upload it here. Use /export in Claude Code to get a transcript."
+4. **"Optional: attach a coding agent session you're particularly proud of."** - .md or .txt file, 25MB max. Flag: "YC is asking for a Claude Code or Cursor session export. If you have a session transcript showing good AI-assisted work, upload it here. Use /export in Claude Code to get a transcript." No upload field for this showed on the form on 2026-12-25 (only two file inputs). If you do not see one, skip it and tell the founder.
 5. "Are people using your product?" - Yes/No radio
    - If Yes: reveals "How many active users or customers do you have? How many are paying? Who is paying you the most, and how much do they pay you?" - fill with specific numbers from profile
 6. "Do you have revenue?" - Yes/No radio
@@ -161,6 +168,8 @@ Fill in order:
      c. "Anything else regarding revenue or growth rate?" - fill if context matters (e.g. one-time grant, throttled growth, pilots closing soon)
 7. "If you are applying with the same idea as a previous batch, did anything change? If you applied with a different idea, why did you pivot and what did you learn from the last idea?" - fill only if reapplying; leave blank if first application
 8. "If you have already participated or committed to participate in an incubator, 'accelerator' or 'pre-accelerator' program, please tell us about it." - fill if applicable
+
+Paxel builder report: YC's FAQ calls it optional and opt-in. Where it appears on the form is unverified. If you see it, leave it for the founder to decide; never opt in or run it.
 
 After filling:
 - Take screenshot
@@ -222,7 +231,7 @@ After filling:
 
 ## Section: Batch Preference
 
-Select: Summer 2026 OR A batch after Summer 2026
+Select the founder's `target_batch`: the open batch, or a later one. Read the option labels on the page and confirm the choice with the founder.
 
 After filling:
 - Output: "Batch preference set. All sections filled."

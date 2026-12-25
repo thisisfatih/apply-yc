@@ -5,9 +5,10 @@ The founder video is the highest-leverage part of the application after the pitc
 ## The video
 
 ### The hard rules
-- **1 minute. Maximum.** Not 1:30. Not 2 minutes. Many applications get rejected for going over.
-- **Unlisted YouTube link.** Not "private" (YC can't view). Not Vimeo or Loom (their guidelines specify YouTube).
-- **All founders on camera.** If you have co-founders, every co-founder appears in the video. This is non-negotiable.
+- **1 minute.** YC says the video should be 1 minute long. Don't run over.
+- **Upload it on the application form.** File upload, max 100MB (seen on the form 2026-04-28; confirm there).
+- **Only the founders talking.** No demo or promo footage; the demo has its own field.
+- **All founders on camera.** If you can't be in one room, screen-record a video call. If you have co-founders, every co-founder appears in the video. This is non-negotiable.
 - **Introduce yourselves.** Name, role, and what your company does.
 
 ### What YC wants to see
@@ -38,7 +39,7 @@ This is a structure, not a script. Memorize the points; speak naturally.
 - Decent lighting. Window in front of you, not behind. No backlit silhouettes.
 - Decent mic. AirPods or a $30 USB mic beats the laptop mic.
 - Phone camera at eye level (not below - no chin-cam) or laptop camera with the laptop raised on books.
-- All co-founders in frame, not split-screen unless you literally cannot be in the same room.
+- All co-founders in frame. A recorded video call is fine if you are in different places.
 - Test record 30 seconds first. Listen back. Adjust.
 
 ### Common failure modes Claude should flag

@@ -5,7 +5,7 @@ If the founder got an interview, the goal of this section is to **calibrate them
 ## The format
 
 - **10 minutes.** Not 30. Not 15. Ten.
-- **Zoom call.** All founders on camera.
+- **Video call** (mostly; see `yc-context.md`). All founders on camera.
 - **2-3 YC partners.** They've read your application and have it open.
 - **No presentations, no slide decks.** They explicitly don't want them.
 - **Conversation-style.** They ask questions, you answer. They may ask to see a demo.

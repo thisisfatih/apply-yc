@@ -5,6 +5,32 @@ This project adheres to [Semantic Versioning](https://semver.org) and [Keep a Ch
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-25
+
+### Changed
+
+- Refreshed YC facts from ycombinator.com: open batch is Spring 2027 (on-time deadline February 22, 2027), 2027 application calendar added, Winter 2027 RFS list, two new General Partners.
+- Batch names and deadlines now live only in `yc-context.md`; other skill files point to it and check today's date first.
+- `founder-profile` records a `target_batch`; `form-fill` refuses a passed one and re-checks field selectors before filling.
+
+### Verified
+
+- Main-form text field names match the live form (2026-12-25). No coding agent session upload or category `select` showed.
+
+### Added
+
+- `scripts/check_facts.py` and CI step: version sync (including `marketplace.json`), single-sourced batch facts, frontmatter check; weekly run fails on stale facts.
+- `skills/form-fill/scripts/dump-form-fields.js`: list form fields without reading values.
+
+### Fixed
+
+- Invalid YAML frontmatter in `yc-application` and `onboarding` skills.
+- $375k SAFE was described as capped; it is uncapped.
+- Reapply statistic corrected from 30% to about half.
+- A field-map snippet that printed typed form values was removed.
+- Founder video guidance no longer says to use an unlisted YouTube link.
+- `marketplace.json` version was stuck at 0.3.0.
+
 ## [1.0.1] - 2026-07-26
 
 ### Changed
