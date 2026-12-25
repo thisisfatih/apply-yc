@@ -11,6 +11,22 @@ Three phases - all must complete before anything gets drafted or filled.
 
 ---
 
+## Fast-Track Mode (Zero-Load Auto-Ingest)
+
+Before asking manual discovery questions:
+1. Check if `.temp/auto-ingest.md` already exists. If not, and the founder has a repo or website, offer to run the `auto-ingest` skill first: *"Drop your repo path/URL and website (+ optional Stripe/bank CSV, LinkedIn PDF, or prior YC app) and I'll pre-fill ~75% of your profile automatically."*
+2. If `.temp/auto-ingest.md` exists: **do NOT re-ask anything already verified** (tech stack, git velocity, who writes code, website description, pricing, Stripe 6-month revenue, bank burn/runway, or pre-researched competitors).
+3. Run a tight **5-8 question micro-interview** covering only the remaining `TBD` human-only items:
+   - Phase 0 reapply status & prior YC feedback (skip if parsed from prior app)
+   - Active users, daily/weekly retention, and revenue (skip if Stripe/analytics connected)
+   - Founder origin story & earned secret (why this idea, why you, what competitors miss)
+   - Hardest achievement outside this startup (`most_impressive_thing`) + non-computer system hack (`wildcard_hack`)
+   - Co-founder origin & shared shipped project (if >1 founder)
+   - Legal entity, equity split, investments, cash/burn/runway (skip any parsed from bank/cap table)
+   - 1-3 other ideas considered + why YC + confirm auto-detected Angle Analysis
+
+---
+
 ## Target batch
 
 Read the "Current cycle" section of `../yc-application/references/yc-context.md`, compare it with today's date, and tell the founder which batch they are applying to and when it closes. Record it as `target_batch`.
@@ -281,6 +297,8 @@ FOUNDER_PROFILE
 - target_batch: [batch name and deadline]
 - why_yc: [what convinced them to apply, referral, events attended]
 - how_heard: [e.g. "Twitter / friend referral / YC blog"]
+- paxel_token: [optional - only if founder opted into paxel.ycombinator.com, else N/A]
+- voice_sample: [2-3 short lines from founder's README/commits/posts to preserve authentic voice]
 
 ## Narrative (from Phase 2 - for yc-application use)
 

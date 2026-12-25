@@ -1,7 +1,7 @@
 {
   "name": "apply-yc",
-  "version": "1.1.0",
-  "description": "Help founders write, draft, critique, and auto-fill their Y Combinator application.",
+  "version": "2.0.0",
+  "description": "Zero-load Y Combinator application toolkit: auto-ingest repo and website, draft and critique answers in founder voice, audit founder video, auto-record product demo, and auto-fill the YC form.",
   "author": {
     "name": "thisisfatih",
     "email": "fatih@fatihunver.com",
@@ -9,5 +9,5 @@
   },
   "repository": "https://github.com/thisisfatih/apply-yc",
   "license": "MIT",
-  "keywords": ["yc", "ycombinator", "startup", "application", "fundraising"]
+  "keywords": ["yc", "ycombinator", "startup", "application", "fundraising", "cursor", "codex", "antigravity", "copilot"]
 }

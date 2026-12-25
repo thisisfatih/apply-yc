@@ -5,7 +5,7 @@ description: Help founders write, draft, critique, and improve their Y Combinato
 
 # YC Application Skill
 
-This skill helps a founder go from "I'm thinking about YC" to a submitted application that maximizes their chances of getting an interview. It draws on Paul Graham's "How to Apply to Y Combinator," partner commentary from Michael Seibel / Garry Tan / Dalton Caldwell / Jessica Livingston, two real successful applications (Dropbox S07, Basedash S20), and current YC priorities.
+This skill helps a founder go from "I'm thinking about YC" to a submitted application that maximizes their chances of getting an interview. It draws on Paul Graham's "How to Apply to Y Combinator," partner commentary from Garry Tan / Jared Friedman / Harj Taggar / Diana Hu / Brad Flora / Gustaf Alstromer / Michael Seibel / Dalton Caldwell / Jessica Livingston, real accepted applications (Dropbox S07, DoorDash S13, GitLab W15, Razorpay W15, Flex S16, OpenPhone S18, Basedash S20, PostHog/Supabase W20), published rejection postmortems, and current YC priorities.
 
 ## Why this skill exists
 
@@ -30,13 +30,17 @@ The right next step depends on where the founder is. Identify which of these mat
 
 **3. Founder is stuck on one specific question.** → Jump to `references/application-questions.md`, find that question, draft 2-3 alternative versions for them to pick between. The "What is your company going to make?" and the 50-character pitch are the highest-stakes; spend the most care there.
 
-**4. Founder is preparing the founder video.** → Read `references/video-and-demo.md`. Different rules apply: 1 minute, uploaded on the form, no script, all founders on camera, decent audio.
+**4. Founder is preparing the founder video or product demo.** → Hand off to the `video-demo` skill (and read `references/video-and-demo.md`). Founder video: 1 minute, raw human on camera (NEVER AI-generated or scripted), 4-bullet shot card + `audit_video.py`. Product demo: Playwright auto-recorder (`record_demo.mjs`) showing working software with real data.
 
-**5. Founder got an interview.** → Read `references/interview-prep.md`. The interview is 10 minutes, 2-3 partners, they've read the application. The single best preparation is *not* mock interviews - it's making real progress between application and interview. Give them the question bank and the "don't rehearse" framing.
+**5. Founder got an interview.** → Read `references/interview-prep.md`. The interview is 10 minutes, 2-3 partners, they've read the application. The single best preparation is *not* repeated mock interviews - it's making real progress between application and interview. Give them the question bank, the cold-numbers sheet, and offer at most ONE 10-minute rapid-fire stress test (Mode 9) targeting their application's weak spots.
 
 **6. Founder is reapplying.** → First check FOUNDER_PROFILE for `reapply_change` and scenario type - if founder-profile has already run, all scenario analysis is there; do not re-ask those questions. If no FOUNDER_PROFILE exists, run founder-profile before drafting. Then read `references/reapplying.md` and use the rubric matching the scenario type (A/B/C/D/E). The "what changed since last time" question becomes critical and is a real opportunity, not a chore.
 
-**7. Founder wants strategic context - should they apply, what is YC looking for now, what's an RFS.** → Read `references/yc-context.md`. Covers batch structure, the application calendar, YC's AI-heavy priorities, deal terms ($500k = $125k for 7% + $375k uncapped MFN SAFE), acceptance dynamics, and the current Requests for Startups themes (authorship rotates, and is not just Garry Tan). For founders asking specifically about how Garry thinks or what the current YC CEO is optimizing for, also read `references/garry-philosophy.md`.
+**7. Founder wants strategic context - should they apply, what is YC looking for now, what's an RFS.** → Read `references/yc-context.md`. Covers batch structure, the application calendar, YC's AI-heavy priorities, Paxel builder reports, deal terms ($500k = $125k for 7% + $375k uncapped MFN SAFE), acceptance dynamics, and the current Requests for Startups themes (authorship rotates, and is not just Garry Tan). For founders asking specifically about how Garry thinks or what the current YC CEO is optimizing for, also read `references/garry-philosophy.md`.
+
+**8. Founder already submitted and hit a new milestone (post-submission update).** → Partners explicitly welcome concise updates when real progress happens between submission and decisions. If a repo is present, run `git log --since=<submit_date> --oneline` (or ask what shipped / what revenue or users changed since submitting). Draft a 3-5 line bulleted YC portal update: numbers-first delta (old -> new), concrete shipped feature/customer, zero fluff. Never send an update with no material change.
+
+**9. Founder wants a 1-shot 10-minute partner stress test.** → Read `references/interview-prep.md` ("1-Shot Rapid-Fire Partner Stress Test"). Hard cap: ONE session only (do not run endless mock drills). Ask 8-10 blunt, rapid-fire questions one at a time, specifically probing the weakest answers in `.temp/founder-profile.md` / `.temp/yc-application-draft.md` plus cold numbers (MRR, growth, churn, burn, runway). Interrupt if an answer exceeds 3 sentences. End with a 3-bullet scorecard of what to sharpen before interview day.
 
 ## Check the date first
 
@@ -113,16 +117,19 @@ When critiquing:
 
 ## Related skills
 
-- `founder-profile` - structured intake to capture all founder/company data in YC form order. Run before form-fill.
-- `form-fill` - Playwright-based auto-fill. Claude fills every field, founder approves each section, founder clicks all buttons. Requires Playwright MCP and a completed founder profile.
+- `auto-ingest` - zero-load intake: scans your repo, website, and optional Stripe/bank/LinkedIn/prior-app exports to pre-fill ~75% of FOUNDER_PROFILE before asking a question.
+- `founder-profile` - structured discovery (full or 5-8 question Fast-Track) + angle analysis. Run before drafting or form-fill.
+- `video-demo` - unscripted 60s founder video shot card, ffmpeg local video auditor, and Playwright auto-demo recorder.
+- `form-fill` - Playwright-based auto-fill. Agent fills every field, founder approves each section, founder clicks all buttons. Requires Playwright MCP and a completed founder profile.
 
 ## Reference files
 
-- `references/application-questions.md` - the full current question list (Company, Founders, Progress, Idea, Equity, Legal, Others) with word limits, what each is really asking, partner rubric, and example answers from Dropbox S07 and Basedash S20
-- `references/critique-rubric.md` - the question-by-question checklist for evaluating an existing draft, organized around partner failure modes
+- `references/application-questions.md` - the full current question list (Company, Founders, Progress, Idea, Equity, Legal, Others) with word limits, what each is really asking, partner rubric, and example answers
+- `references/critique-rubric.md` - the question-by-question checklist, Anti-AI-Slop & voice pass, retention check, and thin-wrapper check
+- `references/rejected-patterns.md` - real rejection postmortems, before/after reapplication diffs, and YC partner tips digest (X/Twitter, Lightcone, HN)
 - `references/video-and-demo.md` - founder video guidelines and demo expectations
-- `references/interview-prep.md` - interview format, common questions, what to do and not do
+- `references/interview-prep.md` - interview format, common questions, 1-shot stress test, and post-submission updates
 - `references/reapplying.md` - strategy for the "what changed" question and how to handle a previous rejection
-- `references/yc-context.md` - current batch structure, deal terms, RFS themes, who the partners are, and strategic context
-- `references/successful-applications.md` - full text of Dropbox S07 and Basedash S20 applications with annotations on what works and why
+- `references/yc-context.md` - current batch structure, deal terms, RFS themes, Paxel builder reports, partner roster, and strategic context
+- `references/successful-applications.md` - annotated accepted applications (Dropbox S07, DoorDash S13, GitLab W15, Razorpay W15, Flex S16, OpenPhone S18, Basedash S20, PostHog/Supabase W20)
 - `references/garry-philosophy.md` - Garry Tan's operating principles (Boil the Ocean, Jevons Paradox, ephemeralization, builder voice) applied to YC application coaching. Source: garryslist.org + garrytan/gstack.

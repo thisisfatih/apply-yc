@@ -17,6 +17,7 @@ The founder video is the highest-leverage part of the application after the pitc
 - That you can communicate clearly without a polished script.
 
 ### What kills videos
+- **AI avatars or synthetic TTS voiceovers.** Never AI-generate the founder video. YC uses this 60-second clip to evaluate raw human communication and founder chemistry; synthetic video or voice defeats the entire check and risks instant rejection.
 - **Background music.** YC explicitly dislikes this. It signals overproduction.
 - **Reading from a script.** Reads as wooden. Bullet points to remember are fine; reading sentences is bad.
 - **Cinematic edits, transitions, b-roll.** This is not a launch video. It's a 60-second introduction.
@@ -46,9 +47,11 @@ This is a structure, not a script. Memorize the points; speak naturally.
 
 If the founder is asking for help with the video and shows signs of overproduction (mentioning script, planning B-roll, considering music, planning to "do another take with better lighting and edits"): tell them to stop. The over-produced video is a worse outcome than a slightly rough one. YC has explicitly said this.
 
-If the founder asks Claude to write a video script: don't. Offer to draft a structure or talking points instead, but the script itself defeats the purpose. Suggest the founder do 3-4 unscripted takes and pick the best.
+If the founder asks Claude to write a video script: don't. Offer to draft a structure or talking points instead (use the `video-demo` skill to generate a 4-bullet 60-second shot card and audit their raw take with `audit_video.py`), because the script itself defeats the purpose. Suggest the founder do 3-4 unscripted takes and pick the best.
 
 ## The demo
+
+Unlike the founder video, the product demo CAN be auto-recorded via Playwright using the `video-demo` skill (`skills/video-demo/scripts/record_demo.mjs`) so founders can capture a clean 45-90s working walkthrough with seeded data and optionally layer a 1-take raw voiceover on top.
 
 ### What "demo" means
 A working version of whatever the product is. Not a mockup. Not a Figma file. Not a slide. A thing the partner can either click on or watch you click on.

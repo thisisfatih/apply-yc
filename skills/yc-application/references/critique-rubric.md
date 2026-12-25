@@ -179,3 +179,14 @@ After question-by-question critique, do these holistic checks:
 **The completeness check (Garry's "Boil the Ocean").** Is every question answered at its maximum quality - or just answered? When AI makes the marginal cost of a complete application near-zero, a half-answer is a choice to be smaller. Apply this lens question-by-question: 50-char pitch should have 3+ variants explored; competitors section should name 4-6; impressive thing should be the 5th draft, not the first. See `garry-philosophy.md`.
 
 **The Jevons check.** Does the vision describe what becomes possible at 10x scale - or just what becomes cheaper? "AI replaces manual X" is 2022 thinking. "AI replaces manual X, which unlocks 100x more demand for X, which we handle" is 2026 thinking.
+
+**The Anti-AI-Slop & Voice check (critical in 2025-2026).** YC partners read thousands of LLM-assisted applications per batch and reject generic AI prose on sight. Scan the entire draft for:
+- **LLM tell-words:** `delve`, `seamless`, `testament`, `unlock`, `streamline`, `empower`, `elevate`, `landscape`, `foster`, `harness`, `robust`, `holistic`, `paradigm`, `cutting-edge`, `best-in-class`, `leverage`, `synergy`, `revolutionize`, `transform`. Replace every single one with a concrete fact or plain verb.
+- **Symmetrical LLM rhythm:** Every answer structured as the exact same 3-sentence arc or 3 balanced bullets ("Fast, reliable, and scalable"). Break the symmetry - write unevenly and directly like a real human builder.
+- **Voice match:** If `FOUNDER_PROFILE` includes a `voice_sample` (from their GitHub README, commits, or X posts), check that the drafted answers sound like *that founder* talking over coffee - not like a generic assistant.
+
+**The Retention-Over-Signups check (Gustaf Alstromer / OpenPhone rule).** If user/revenue numbers are small, never pad with waitlist or pageview vanity metrics. Pull forward usage frequency, weekly/daily active ratio, or customer retention (e.g. "9 of 12 beta accounts use it daily").
+
+**The Thin-Wrapper / Frontier-Lab check (Jared Friedman rule).** For AI startups: if an answer reads like a weekend prompt wrapper over an LLM API, flag it as `[WEAK]` or `[KILL]`. Push for the structural wedge: proprietary workflow data, deep system integration, closed feedback loop, regulatory/domain distribution, or specialized evals/models that a frontier lab will not natively replace next quarter.
+
+See `rejected-patterns.md` for real rejection-to-acceptance diffs and partner-specific filters.

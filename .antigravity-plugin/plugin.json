@@ -1,0 +1,11 @@
+{
+  "name": "apply-yc",
+  "version": "2.0.0",
+  "description": "Zero-load Y Combinator application toolkit: auto-ingest repo and website, draft and critique answers in founder voice, audit founder video, auto-record product demo, and fill the YC form.",
+  "author": {
+    "name": "thisisfatih",
+    "url": "https://github.com/thisisfatih"
+  },
+  "repository": "https://github.com/thisisfatih/apply-yc",
+  "homepage": "https://github.com/thisisfatih/apply-yc"
+}
