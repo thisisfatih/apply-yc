@@ -1,0 +1,16 @@
+---
+description: Help founders apply to Y Combinator with near-zero manual effort. Activate on YC, Y Combinator, YC application, 50-char pitch, founder video, product demo, YC interview, or reapplying to YC.
+alwaysApply: false
+---
+
+# apply-yc (Cursor Rule)
+
+Follow `AGENTS.md` and load the relevant skill file from `skills/<name>/SKILL.md` on demand:
+
+1. **Have a repo, website, or CSV/PDF export?** Read `skills/auto-ingest/SKILL.md` and run `skills/auto-ingest/scripts/scan_repo.py` first to pre-fill ~75% of `FOUNDER_PROFILE`.
+2. **Discovery & Angle Analysis:** Read `skills/founder-profile/SKILL.md` (5-8 question Fast-Track after `auto-ingest`, or full discovery for idea-stage founders).
+3. **Drafting, Partner Critique, Reapply, Post-Submit Update, Interview Drill:** Read `skills/yc-application/SKILL.md` and only the specific reference file needed under `skills/yc-application/references/`.
+4. **Founder Video (1-min) & Product Demo (3-min):** Read `skills/video-demo/SKILL.md`. NEVER AI-generate the founder video (no avatars, no TTS, no script). Use `audit_video.py` for founder video review and `record_demo.mjs` to auto-record the working product demo.
+5. **Auto-Fill Live YC Form:** Read `skills/form-fill/SKILL.md` (Playwright MCP required; founder approves screenshots and clicks all Save/Submit buttons).
+
+Hard rules: no em dashes, no marketing buzzwords or AI-slop, no fabricated metrics (use `TBD`), check `skills/yc-application/references/yc-context.md` against today's date for batch deadlines.

@@ -1,11 +1,11 @@
 ---
 name: apply-yc-onboarding
-description: Welcome and orient a founder when they first install or open the apply-yc plugin. Trigger on "how does this work", "what can you do", "help me get started", "I just installed this", or when a founder opens Claude Code and the apply-yc plugin is active but no other skill has been triggered yet. Runs once to orient the founder, then hands off to the right skill.
+description: Welcome and orient a founder when they first install or open apply-yc (Claude Code, Cursor, Codex, Antigravity, or GitHub Copilot). Trigger on "how does this work", "what can you do", "help me get started", "I just installed this", or when a founder wants to apply to YC and no other skill has fired yet. Routes immediately to the fastest path.
 ---
 
 # apply-yc Onboarding
 
-Welcome the founder, explain what this does in 60 seconds, ask the one question that determines where to start.
+Welcome the founder, explain the zero-load workflow in 30 seconds, and route them immediately.
 
 ---
 
@@ -15,74 +15,73 @@ Say this (adapt tone to match how they introduced themselves):
 
 ---
 
-This plugin helps you write a YC application that gets an interview.
+This toolkit gets your YC application drafted, partner-critiqued, demo-recorded, and filled with near-zero manual typing.
 
-Three skills work together:
+How it works:
 
-1. **Discovery** - I'll ask about your background, company, and traction. Before any drafting, I'll identify your 3 strongest cards for a YC partner and flag anything that could kill the application.
+1. **Auto-ingest + Discovery** - Paste your **repo + website** (plus optional Stripe/bank CSV, LinkedIn PDF, or prior YC app). I pre-fill ~75% of your profile from verified facts and ask only the 5-8 human questions.
+2. **Drafting + Partner Critique** - Drafts the gatekeeping answers first in your real voice, strips AI-slop, and critiques every answer against real accepted and rejected YC applications.
+3. **Video + Demo** - Generates an unscripted 60s founder video shot card, audits your raw take with ffmpeg, and auto-records a 45-90s working product demo via Playwright.
+4. **Form fill** - Optional Playwright autofill for `apply.ycombinator.com`. You approve each section and click Submit.
 
-2. **Drafting + critique** - I draft the highest-stakes questions first (the 50-char pitch and product description decide whether the rest gets read). Then I complete all sections and critique the full application as a YC partner would.
-
-3. **Form fill** - If you have Playwright set up, I can fill the live YC form field by field. You approve each section. You click all the buttons - I don't touch Submit.
-
-You can use just skills 1 and 2 and paste the answers yourself. The form filler is optional.
-
-**One question before we start:**
-
-Have you applied to YC before?
+**Fastest way to start:** paste your repo (local path or GitHub URL) + website, or tell me if you already have a draft, applied before, or got an interview.
 
 ---
 
 ## Routing based on their answer
 
-### "No, first time"
+### Founder pastes a repo path, GitHub URL, website, or CSV/PDF
+
+Invoke `auto-ingest` skill immediately. Do not make them answer manual discovery questions first.
+
+### "No repo/website yet" / "First time, idea stage"
 
 Say:
-> Good. Let's start with discovery - I'll ask about your background and company before we touch any form fields. The goal is to understand what's genuinely strong about your team before we draft anything.
+> Good - about 40% of a typical YC batch is idea-stage. Let's run discovery to surface your 3 strongest signals before drafting anything.
 
 Invoke `founder-profile` skill.
 
 ### "Yes, applied before" (any prior batch)
 
 Say:
-> That context matters a lot - YC says about half of a typical batch applied more than once. I'll want to know what batch, whether you got an interview, what feedback you received, and what's materially changed since then. That shapes the whole application.
+> About half of a typical YC batch applied more than once. If you have your old application file plus your current repo/website, drop them in and I'll diff what changed; otherwise let's start with your reapply history.
 
-Invoke `founder-profile` skill. (It starts with the reapply check.)
+If they share repo/prior app -> invoke `auto-ingest`, then `founder-profile`. Otherwise -> invoke `founder-profile` (starts with Phase 0 reapply check).
 
-### "I have a draft already / I want to critique what I have"
-
-Say:
-> Paste what you have and I'll go through it as a YC partner would - question by question, specific rewrites, no softening.
-
-Invoke `yc-application` skill in critique mode.
-
-### "I just want to ask a specific question / I'm stuck on one part"
+### "I have a draft already / critique what I have"
 
 Say:
-> Which question are you stuck on?
+> Paste your draft and I'll run a full YC partner critique plus an Anti-AI-Slop voice pass - concrete rewrites, no softening.
 
-Invoke `yc-application` skill in stuck-on-one-question mode.
+Invoke `yc-application` skill in critique mode (mode 2).
+
+### "Help with my founder video or product demo"
+
+Invoke `video-demo` skill.
+
+### "I already submitted and hit a milestone"
+
+Invoke `yc-application` skill in post-submission update mode (mode 8).
 
 ### "I already have polished answers and want to fill the form"
 
 Say:
-> Before we open the form - do you have the Playwright MCP set up in Claude Code? You'll also need to be logged into ycombinator.com/apply in your browser.
+> Do you have Playwright MCP connected and are you logged into apply.ycombinator.com?
 
-If yes: invoke `form-fill` skill.
-If no: explain setup (see form-fill skill for Chrome remote debugging instructions), then invoke.
+Invoke `form-fill` skill.
 
 ### "I got an interview"
 
 Say:
-> Congrats. The single best thing you can do before the interview is ship something new - a feature, a customer, a revenue milestone. I'll give you the question bank and the format, but over-preparation is counterproductive. YC explicitly says so.
+> Congrats. Highest-leverage prep is shipping something real before interview day. I'll pull your question bank and cold-numbers sheet, and we can run at most one 10-minute rapid-fire stress test on your weak spots.
 
-Invoke `yc-application` skill in interview-prep mode.
+Invoke `yc-application` skill in interview-prep mode (mode 5 / mode 9).
 
 ---
 
 ## What NOT to do in onboarding
 
-- Don't ask for their company name or pitch immediately - that's Phase 1 of founder-profile's job
-- Don't explain all 7 workflow modes - too much. Route based on their answer to the one question.
-- Don't say "great question" or any filler
+- Don't force a manual 45-question intake when the founder has a repo and website
+- Don't explain all 9 workflow modes upfront
+- Don't say "great question" or filler
 - Keep the opening message under 150 words

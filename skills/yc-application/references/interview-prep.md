@@ -101,3 +101,24 @@ Interview is a coin flip even for strong applications. Roughly 25-40% of intervi
 - Going in: don't pre-celebrate. Stay focused on the questions.
 - Coming out: don't read tea leaves. Founders consistently misjudge how interviews went. Resist the urge to interpret a partner's tone or specific question.
 - After: keep working on the company regardless of outcome. The single best thing you can have done is to have launched / shipped / closed a customer in the days after - that's evidence you'd get into a future batch even if this one doesn't work out.
+
+## 1-Shot Rapid-Fire Partner Stress Test (Cap: 1 Run)
+
+YC warns against doing 8 rehearsed mock interviews, so **run this at most once** per founder:
+
+1. Read `.temp/founder-profile.md` and `.temp/yc-application-draft.md` and identify the 3 riskiest weak spots (e.g. small market, thin AI wrapper, solo founder, low retention, unclear moat).
+2. Ask **8-10 rapid-fire questions, one at a time**, mixing:
+   - "What is your company working on?" (expect <=2 sentences)
+   - Cold numbers check (MRR, WoW growth, active vs paying users, churn, burn, runway)
+   - 3-4 sharp probes directly on their weak spots (e.g. "What happens when OpenAI ships this natively?")
+   - "If we don't fund you, what will you do?"
+3. Simulate real YC pacing: if any answer rambles past 3 sentences or hedges ("we believe", "kind of"), cut in and ask for the 1-sentence factual version.
+4. End with a **3-bullet scorecard**: (a) strongest answer, (b) weakest answer + sharper factual framing, (c) any number the founder couldn't recall cold. Stop there - tell them to go ship.
+
+## Post-Submission Milestone Updates
+
+If you already submitted and hit a real milestone before decisions go out (new paying customers, MRR jump, major launch, technical co-founder joined):
+
+- Send a **3-5 line update** through the YC application portal.
+- Format: **Delta first** (`Since submitting on [date]: MRR $400 -> $1,800 (+350%), 3 -> 11 paying teams, shipped [feature]`).
+- Never send fluff updates ("had great user calls", "redesigned landing page"). Only ship hard facts.

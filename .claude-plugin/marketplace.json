@@ -1,6 +1,6 @@
 {
   "name": "apply-yc",
-  "description": "Help founders write YC applications that get interviews. Drafts, critiques, scores, and auto-fills the form.",
+  "description": "Zero-load Y Combinator application toolkit. Auto-ingests repo/website, drafts in founder voice, audits video, records Playwright demo, and auto-fills the form.",
   "owner": {
     "name": "thisisfatih",
     "email": "fatih@fatihunver.com",
@@ -10,8 +10,8 @@
     {
       "name": "apply-yc",
       "source": "./",
-      "description": "Help founders write YC applications that get interviews. Drafts, critiques, scores, and auto-fills the form.",
-      "version": "1.1.0",
+      "description": "Zero-load Y Combinator application toolkit. Auto-ingests repo/website, drafts in founder voice, audits video, records Playwright demo, and auto-fills the form.",
+      "version": "2.0.0",
       "category": "productivity"
     }
   ]

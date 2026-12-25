@@ -38,12 +38,19 @@ Every URL/source pulled from during build. Use to verify claim, refresh stale da
 | Dalton Caldwell - interview guide video (linked from ycombinator.com/interviews) | Interview format, "don't rehearse" framing. |
 | Jessica Livingston - ycombinator.com/blog/tips-for-yc-interviews | Interview tips. |
 
-## Real successful applications
+## Real successful & rejected applications
 
 | Source | Used for |
 |--------|----------|
 | Drew Houston (Dropbox S07) - ycombinator.com/apply/dropbox | Full application text. Quoted extensively. |
-| Max Musing (Basedash S20) - basedash.com/blog/how-to-write-a-successful-yc-application | Full application text + author's commentary. Quoted extensively. |
+| Max Musing (Basedash S20) - basedash.com/blog/how-to-write-a-successful-yc-application | Full application text + 3 prior rejections commentary. |
+| OpenPhone / Quo (S18) - quo.com / shizune.co | Published full application, $320 MRR + 9/12 daily active retention framing. |
+| The Flex Company (S16) - Lauren Schulte Wang (Medium) | Published application, 20k organic signups at $0 CAC, counterintuitive male signup insight. |
+| GitLab (W15), Razorpay (W15), DoorDash (S13) | Publicly cited pitches, pain-vs-proof math (35% vs 95%), unscripted video gold standard. |
+| PostHog (W20), Supabase (W20), Mintlify (W22), Resend (W23) | Modern developer-tool & OSS one-liner / live-code application patterns. |
+| Buffer (Rejected S11) - buffer.com | Published full rejected application ($280/mo MRR) and postmortem. |
+| Paxel - paxel.ycombinator.com | Local Docker coding-agent transcript profiler (Claude Code, Cursor, Codex CLI) generating optional YC Builder Profile tokens. Verified 2026-12-25. |
+| Active YC Partners (Lightcone Podcast, X/Twitter, YC YouTube) | Partner tips digest: Garry Tan, Jared Friedman, Harj Taggar, Diana Hu, Brad Flora, Gustaf Alstromer, Tom Blomfield, Pete Koomen, Aaron Epstein. |
 
 ## Third-party guides (cross-referenced for question wording, not quoted)
 

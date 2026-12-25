@@ -21,7 +21,10 @@ CYCLE_FACT = re.compile(
     r" \d{1,2}, 20[2-9]\d)\b",
     re.I,
 )
-HISTORICAL = "skills/yc-application/references/successful-applications.md"
+HISTORICAL = (
+    "skills/yc-application/references/successful-applications.md",
+    "skills/yc-application/references/rejected-patterns.md",
+)
 
 
 def read(path):
@@ -40,6 +43,7 @@ def versions():
     market = json.loads(read(".claude-plugin/marketplace.json"))
     return {
         "plugin.json": json.loads(read(".claude-plugin/plugin.json"))["version"],
+        "antigravity plugin.json": json.loads(read(".antigravity-plugin/plugin.json"))["version"],
         "marketplace.json": market["plugins"][0]["version"],
         "README badge": found(r"badge/version-([\d.]+)-", read("README.md"), "README badge"),
         "CHANGELOG": found(r"^## \[(\d[\d.]*)\]", read("CHANGELOG.md"), "CHANGELOG version"),
@@ -51,8 +55,9 @@ def errors():
     v = versions()
     if len(set(v.values())) > 1:
         out.append(f"versions differ: {v}")
+    allowed = (CONTEXT, *HISTORICAL)
     for path in glob.glob("skills/**/*.md", recursive=True):
-        if path not in (CONTEXT, HISTORICAL):
+        if path not in allowed:
             for hit in CYCLE_FACT.findall(read(path)):
                 out.append(f"{path}: '{hit}' belongs only in {CONTEXT}")
     for path in glob.glob("skills/*/SKILL.md"):

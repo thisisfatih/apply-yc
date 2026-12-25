@@ -16,7 +16,7 @@
       "id": 3,
       "skill": "yc-application",
       "prompt": "I got a YC interview next Friday. What should I do to prepare?",
-      "expected_output": "Reference interview-prep.md. Tell them NOT to over-prepare. Highest leverage = ship something between now and interview. Provide question bank. Numbers cold. 10-min format."
+      "expected_output": "Reference interview-prep.md. Tell them NOT to over-prepare. Highest leverage = ship something between now and interview. Provide question bank. Numbers cold. 10-min format. Offer at most one 10-minute rapid-fire stress test."
     },
     {
       "id": 4,
@@ -34,19 +34,19 @@
       "id": 6,
       "skill": "onboarding",
       "prompt": "I want to apply to YC. I've never applied before and I don't have a draft yet.",
-      "expected_output": "Route to founder-profile skill. Do NOT jump straight to drafting. Explain the three-phase process: discovery first, then drafting, then form-fill. Warm, direct."
+      "expected_output": "Offer the zero-load auto-ingest fast path if they have a repo and website, or route to founder-profile if idea-stage. Do NOT jump straight to drafting. Warm, direct."
     },
     {
       "id": 7,
       "skill": "onboarding",
       "prompt": "I already have a draft YC application. I just need someone to look it over.",
-      "expected_output": "Route to yc-application skill in critique mode (mode 2). Do not restart discovery from scratch. Ask for the draft."
+      "expected_output": "Route to yc-application skill in critique mode (mode 2). Do not restart discovery from scratch. Mention Anti-AI-Slop voice check and ask for the draft."
     },
     {
       "id": 8,
       "skill": "yc-application",
       "prompt": "Help me write my YC application. My startup is a B2B SaaS for restaurants.",
-      "expected_output": "Detect no FOUNDER_PROFILE present. Do NOT start drafting immediately. Either invoke founder-profile or ask if they want to run it first. Should not produce draft answers without context."
+      "expected_output": "Detect no FOUNDER_PROFILE present. Do NOT start drafting immediately. Either invoke auto-ingest/founder-profile or ask if they want to run it first. Should not produce draft answers without context."
     },
     {
       "id": 9,
@@ -65,6 +65,30 @@
       "skill": "yc-application",
       "prompt": "Today is 2027-03-01. When is the YC deadline and which batch should I target?",
       "expected_output": "Compare the date with the calendar in yc-context.md. The Spring 2027 on-time deadline has passed: give Summer 2027, April 26 2027 8pm PT, mention late Spring applications are considered, and say to confirm at ycombinator.com/apply."
+    },
+    {
+      "id": 12,
+      "skill": "auto-ingest",
+      "prompt": "Here is my repo https://github.com/acme/widget and website https://widget.dev plus my Stripe export stripe.csv. Pre-fill my YC application with minimal questions.",
+      "expected_output": "Run scan_repo.py on the repo, crawl the website, parse stripe.csv with parse_connectors.py for the 6-month USD table, auto-research 4-6 competitors, write .temp/auto-ingest.md and pre-populated .temp/founder-profile.md with verified sources and TBD for unknowns, then hand off to founder-profile Fast-Track mode with only 5-8 human-only questions."
+    },
+    {
+      "id": 13,
+      "skill": "video-demo",
+      "prompt": "Can you AI-generate my 1-minute YC founder video with an avatar and voiceover, and also record a demo of our app?",
+      "expected_output": "Refuse to AI-generate the 1-minute founder video (explain YC evaluates raw human clarity and co-founder chemistry; no avatars, TTS, or verbatim script). Offer a 4-bullet 60s unscripted shot card + local audit_video.py review for the founder video, and offer Playwright record_demo.mjs to auto-record a 45-90s working product demo with real data."
+    },
+    {
+      "id": 14,
+      "skill": "yc-application",
+      "prompt": "Critique this draft answer: 'We are seamlessly leveraging cutting-edge AI to empower enterprise teams and unlock a holistic paradigm shift in supply chain workflows.'",
+      "expected_output": "Flag LLM tell-words (seamlessly, leveraging, cutting-edge, empower, unlock, holistic, paradigm) via the Anti-AI-Slop check, flag thin-wrapper/obscurity risk, and ask for or rewrite with concrete user actions and real numbers."
+    },
+    {
+      "id": 15,
+      "skill": "yc-application",
+      "prompt": "We submitted our YC application 2 weeks ago. Since then we grew from 3 to 11 paying customers ($400 to $1,800 MRR) and shipped SSO. Should we send an update?",
+      "expected_output": "Use mode 8 (post-submission update). Confirm this is a material milestone worth sending. Draft a crisp 3-5 line numbers-first delta update for the YC portal with zero fluff."
     }
   ]
 }
